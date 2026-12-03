@@ -17,7 +17,7 @@ public class OllamaService {
     private String apiKey;
 
     private static final String GEMINI_URL =
-    "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent";
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent";
     public String generateResponse(String prompt) {
 
         Map<String, Object> part = Map.of("text", prompt);
