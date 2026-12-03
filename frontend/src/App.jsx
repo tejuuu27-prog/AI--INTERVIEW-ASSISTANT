@@ -77,7 +77,7 @@ const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
       formData.append("uploadedBy", "demo-user");
 
       const response = await fetch(
-        "http://localhost:8080/api/resume/upload",
+        "https://ai-interview-assistant-production-5125b4e4.up.railway.app/api/resume/upload",
         {
           method: "POST",
           body: formData,
@@ -129,7 +129,7 @@ const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
        */
 
       const response = await fetch(
-        "http://localhost:8080/api/resume/analyze/latest"
+        "https://ai-interview-assistant-production-5125b4e4.up.railway.app/api/resume/analyze/latest"
       );
 
       if (!response.ok) {
@@ -164,7 +164,7 @@ const handleGenerateQuestions = async () => {
     setUploadStatus("");
 
     const response = await fetch(
-      "http://localhost:8080/api/resume/questions/latest"
+      "https://ai-interview-assistant-production-5125b4e4.up.railway.app/api/resume/questions/latest"
     );
 
     if (!response.ok) {
@@ -213,7 +213,7 @@ const handleSubmitAnswer = async () => {
     setUploadStatus("");
 
     const response = await fetch(
-      "http://localhost:8080/api/interview/feedback",
+      "https://ai-interview-assistant-production-5125b4e4.up.railway.app/api/interview/feedback",
       {
         method: "POST",
         headers: {
@@ -273,7 +273,7 @@ const handleSubmitAnswer = async () => {
        */
 
       const response = await fetch(
-        "http://localhost:8080/api/resume/mock-interview/result",
+        "https://ai-interview-assistant-production-5125b4e4.up.railway.app/api/resume/mock-interview/result",
         {
           method: "POST",
           headers: {
