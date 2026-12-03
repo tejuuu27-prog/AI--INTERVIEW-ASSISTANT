@@ -13,7 +13,10 @@ import com.aiinterview.backend.dto.LoginRequest;
 
 @RestController
 @RequestMapping("/api/users")
-@CrossOrigin(origins = "*")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://ai-interview-assistant-two-lilac.vercel.app"
+})
 public class UserController {
 
     @Autowired

@@ -6,7 +6,11 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/interview")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://ai-interview-assistant-two-lilac.vercel.app",
+    "https://ai-interview-assistant-bwc3iltea-tejuuu27-prog.vercel.app"
+})
 public class InterviewController {
 
     private final MockInterviewService mockInterviewService;

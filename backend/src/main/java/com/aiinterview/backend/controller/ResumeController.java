@@ -18,7 +18,10 @@ import com.aiinterview.backend.service.OllamaService;
 
 @RestController
 @RequestMapping("/api/resume")
-@CrossOrigin(origins = "*")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://ai-interview-assistant-two-lilac.vercel.app"
+})
 public class ResumeController {
 
     @Autowired
